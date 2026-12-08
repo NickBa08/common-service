@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Le code COMMUN (son propre dépôt GitHub). Ce n'est PAS une application :
+  c'est une bibliothèque (JAR) que les services ajoutent dans leurs dépendances.
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.asystresources.demo</groupId>
+        <artifactId>assurance-demo-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>common-service</artifactId>
+
+    <properties>
+        <!-- Pas de main() ici : on garde un JAR normal, utilisable comme dépendance -->
+        <spring-boot.repackage.skip>true</spring-boot.repackage.skip>
+    </properties>
+</project>
